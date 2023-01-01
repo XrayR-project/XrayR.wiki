@@ -1,3 +1,7 @@
+# How to custom your own XrarR
+
+Save below code to `main.go` and sync all imports, then `go run main.go`.
+You can get a custom XrayR backend. Easy to modify and sync with official features.
 ```go
 package main
 
@@ -67,7 +71,7 @@ func getConfig() *viper.Viper {
 	return config
 }
 
-func TestCv(t *testing.T) {
+func main() {
 	flag.Parse()
 	showVersion()
 	if *printVersion {
@@ -109,5 +113,3 @@ func TestCv(t *testing.T) {
 	}
 }
 ```
-Save above code to `main.go` and sync all imports, then `go run main.go`.
-You can get a custom XrayR backend. Easy to modify and sync with official features.
