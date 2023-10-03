@@ -1,4 +1,4 @@
-# How to custom your own XrarR
+# How to custom your own XrayR
 
 Save below code to `main.go` and sync all imports, then `go run main.go`.
 You can get a custom XrayR backend. Easy to modify and sync with official features.
